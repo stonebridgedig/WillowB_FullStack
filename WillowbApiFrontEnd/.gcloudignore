@@ -1,0 +1,12 @@
+# Ignore Visual Studio internal tracking and lock files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Ignore compiled build outputs
+bin/
+obj/
+
+# Ignore Docker files you don't need uploaded
+.dockerignore

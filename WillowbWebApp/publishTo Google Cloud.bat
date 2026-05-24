@@ -1,0 +1,1 @@
+gcloud run deploy willowbwebapp --source . --region=us-west1 --allow-unauthenticated

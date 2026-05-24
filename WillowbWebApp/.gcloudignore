@@ -1,0 +1,8 @@
+.vs/
+.git/
+.next/
+node_modules/
+.env.local
+.env.development.local
+.env.preview.local
+.env.production.local

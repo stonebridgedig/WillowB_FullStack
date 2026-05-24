@@ -1,0 +1,46 @@
+# --- Visual Studio / .NET Core ---
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# --- Node / Next.js Dependencies & Builds ---
+node_modules/
+.next/
+out/
+build/
+/coverage
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# --- Debug & Log files ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.pem
+
+# --- Safe Environment Secret Rules ---
+# This explicitly blocks sensitive values but allows next-env.d.ts to stay tracked
+.env
+.env.local
+.env.development.local
+.env.preview.local
+.env.production.local
+.env*.local
+
+# --- Third-Party Platforms ---
+.vercel
+
+# --- Operating Systems ---
+Thumbs.db
+.DS_Store
+*.tsbuildinfo
